@@ -22,5 +22,13 @@ WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://omnify.antapuraeliteindonesia.com/#/')
 
+CustomKeywords.'auth.LoginWithSuperUser.login'
+
+WebUI.click(findTestObject('Object Repository/Page_Omnify/div_Masuk ke Portal arrow_forward'))
+
+WebUI.click(findTestObject('Object Repository/Page_Omnify/i_Bengkel_q-icon mdi mdi-chevron-down q-exp_357175'))
+
+WebUI.delay(5)
+
 WebUI.closeBrowser()
 

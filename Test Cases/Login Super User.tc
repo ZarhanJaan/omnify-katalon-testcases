@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Login Super User</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Zarhan Atallah</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Zarhan Atallah</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>00f935cd-204e-493e-b282-87d0330c327c</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>00f935cd-204e-493e-b282-87d0330c327c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4267044f-6783-4551-9c81-bf390db418c8</testCaseGuid>
+</TestCaseEntity>
